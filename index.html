@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harender Pal Singh — Training Manager & Quality Professional</title>
+<meta name="description" content="Portfolio of Harender Pal Singh — Training Manager, Quality Analyst & Content Creator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12151f;
+    --ink-2:#191d2b;
+    --paper:#f4ecd8;
+    --paper-2:#ece2ca;
+    --amber:#e2a63e;
+    --teal:#2f7a6c;
+    --rust:#c1573b;
+    --line:#3a3f52;
+    --paper-line:#c9bd9c;
+    --text-soft:#a9adc0;
+    --text-paper:#3a3423;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--paper);
+    font-family:'Work Sans', sans-serif;
+    font-weight:400;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 48px 48px;
+    background-position:center top;
+  }
+  .bg-wrap{ background: linear-gradient(180deg, rgba(18,21,31,0.97), rgba(18,21,31,0.99) 40%, var(--ink) 100%); }
+  h1,h2,h3{ font-family:'Fraunces', serif; margin:0; letter-spacing:-0.01em; }
+  .mono{ font-family:'IBM Plex Mono', monospace; }
+  a{ color:inherit; }
+  .wrap{ max-width:1040px; margin:0 auto; padding:0 28px; }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky; top:0; z-index:50;
+    backdrop-filter:blur(10px);
+    background:rgba(18,21,31,0.82);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{ display:flex; align-items:center; justify-content:space-between; height:66px; }
+  .brand{ font-family:'Fraunces', serif; font-size:1.05rem; font-weight:600; }
+  .brand span{ color:var(--amber); }
+  .nav-links{ display:flex; gap:28px; list-style:none; margin:0; padding:0; font-family:'IBM Plex Mono', monospace; font-size:0.78rem; letter-spacing:0.06em; text-transform:uppercase; }
+  .nav-links a{ text-decoration:none; color:var(--text-soft); transition:color .2s; position:relative; }
+  .nav-links a:hover, .nav-links a:focus-visible{ color:var(--amber); }
+  .nav-toggle{ display:none; }
+
+  /* ---------- HERO ---------- */
+  header.hero{ padding:96px 0 80px; position:relative; overflow:hidden; }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:'IBM Plex Mono', monospace; font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--amber); border:1px solid var(--amber); padding:6px 14px; border-radius:999px;
+    margin-bottom:26px;
+  }
+  .eyebrow::before{ content:''; width:6px; height:6px; border-radius:50%; background:var(--amber); display:inline-block; }
+  h1.name{ font-size:clamp(2.6rem, 7vw, 5rem); line-height:0.98; font-weight:600; color:var(--paper); }
+  .role-line{ margin-top:22px; font-size:clamp(1.1rem, 2.6vw, 1.5rem); color:var(--text-soft); font-weight:300; max-width:640px; }
+  .role-line strong{ color:var(--paper); font-weight:500; }
+  .hero-grid{ display:grid; grid-template-columns:1.5fr 1fr; gap:40px; align-items:center; }
+  .hero-desc{ margin-top:26px; max-width:560px; color:var(--text-soft); line-height:1.7; font-size:0.98rem; }
+  .chip-row{ display:flex; flex-wrap:wrap; gap:12px; margin-top:34px; }
+  .chip{
+    font-family:'IBM Plex Mono', monospace; font-size:0.8rem; text-decoration:none;
+    padding:10px 16px; border:1px solid var(--line); border-radius:8px; color:var(--paper);
+    display:inline-flex; align-items:center; gap:8px; transition:all .2s;
+  }
+  .chip:hover, .chip:focus-visible{ border-color:var(--amber); color:var(--amber); outline:none; }
+
+  /* stamp */
+  .stamp-wrap{ display:flex; justify-content:center; }
+  .stamp{ width:200px; height:200px; animation:spin 34s linear infinite; }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+  .stamp-core{
+    width:200px; height:200px; border-radius:50%;
+    border:2px dashed var(--amber);
+    display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .stamp-inner{
+    width:150px; height:150px; border-radius:50%; border:2px solid var(--teal);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; color:var(--teal); font-family:'IBM Plex Mono', monospace;
+    transform:rotate(-360deg); animation:spin-rev 34s linear infinite;
+  }
+  @keyframes spin-rev{ to{ transform:rotate(-360deg); } }
+  .stamp-inner b{ font-size:1.7rem; color:var(--amber); font-family:'Fraunces', serif; }
+  .stamp-inner small{ font-size:0.62rem; letter-spacing:0.1em; margin-top:4px; }
+
+  /* ---------- SECTION HEADERS ---------- */
+  section{ padding:76px 0; }
+  .sec-head{ display:flex; align-items:baseline; gap:18px; margin-bottom:44px; }
+  .sec-num{ font-family:'IBM Plex Mono', monospace; color:var(--amber); font-size:0.85rem; }
+  .sec-title{ font-size:clamp(1.6rem,3.4vw,2.3rem); color:var(--paper); font-weight:600; }
+  .sec-line{ flex:1; height:1px; background:var(--line); }
+
+  /* ---------- SUMMARY MARQUEE ---------- */
+  .marquee-band{ border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--ink-2); overflow:hidden; padding:16px 0; }
+  .marquee-track{ display:flex; gap:44px; white-space:nowrap; animation:scroll 32s linear infinite; width:max-content; }
+  @keyframes scroll{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
+  .marquee-track span{ font-family:'IBM Plex Mono', monospace; font-size:0.82rem; color:var(--text-soft); letter-spacing:0.04em; }
+  .marquee-track span b{ color:var(--amber); }
+
+  /* ---------- EXPERIENCE : TICKET STUBS ---------- */
+  .ticket{
+    display:grid; grid-template-columns:150px 1fr; background:var(--paper); color:var(--text-paper);
+    border-radius:14px; overflow:hidden; margin-bottom:34px; position:relative;
+    box-shadow:0 18px 40px -20px rgba(0,0,0,0.55);
+    opacity:0; transform:translateY(24px); transition:opacity .6s ease, transform .6s ease;
+  }
+  .ticket.in-view{ opacity:1; transform:translateY(0); }
+  .stub{
+    background:var(--paper-2); border-right:2px dashed var(--paper-line);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:20px 10px; position:relative; gap:10px;
+  }
+  .stub::before, .stub::after{
+    content:''; position:absolute; width:20px; height:20px; background:var(--ink); border-radius:50%;
+    right:-11px;
+  }
+  .stub::before{ top:-11px; }
+  .stub::after{ bottom:-11px; }
+  .stub .dates{ font-family:'IBM Plex Mono', monospace; font-size:0.72rem; writing-mode:vertical-rl; text-orientation:mixed; letter-spacing:0.05em; color:var(--text-paper); font-weight:500; }
+  .stub .status{
+    font-family:'IBM Plex Mono', monospace; font-size:0.6rem; letter-spacing:0.08em; text-transform:uppercase;
+    padding:4px 8px; border-radius:4px; border:1px solid var(--teal); color:var(--teal); transform:rotate(-8deg);
+  }
+  .stub .status.now{ border-color:var(--rust); color:var(--rust); }
+  .ticket-body{ padding:26px 30px; }
+  .ticket-body h3{ font-size:1.25rem; color:var(--text-paper); font-weight:600; }
+  .ticket-body .org{ font-family:'IBM Plex Mono', monospace; font-size:0.8rem; color:var(--rust); margin-top:4px; margin-bottom:14px; display:block; }
+  .ticket-body ul{ margin:0; padding-left:18px; color:#4a4531; line-height:1.65; font-size:0.92rem; }
+  .ticket-body li{ margin-bottom:6px; }
+  .ticket-body li::marker{ color:var(--teal); }
+
+  /* ---------- SKILLS ---------- */
+  .skill-grid{ display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }
+  .panel{ background:var(--ink-2); border:1px solid var(--line); border-radius:14px; padding:30px; }
+  .panel h3{ font-size:1rem; color:var(--amber); font-family:'IBM Plex Mono', monospace; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:20px; }
+  .check-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px; }
+  .check-list li{ display:flex; align-items:center; gap:12px; font-size:0.95rem; color:var(--paper); }
+  .check-list li::before{ content:'✓'; color:var(--teal); font-weight:700; border:1px solid var(--teal); width:22px; height:22px; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:0.75rem; flex:none; }
+  .tag-cloud{ display:flex; flex-wrap:wrap; gap:10px; }
+  .tag{ font-family:'IBM Plex Mono', monospace; font-size:0.78rem; padding:8px 14px; border-radius:999px; border:1px solid var(--line); color:var(--text-soft); }
+
+  /* ---------- EDUCATION / LANGUAGES ---------- */
+  .two-col{ display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+  .edu-card{ border:1px solid var(--line); border-radius:14px; padding:24px; background:var(--ink-2); margin-bottom:18px; }
+  .edu-card .deg{ font-family:'Fraunces', serif; font-size:1.1rem; color:var(--paper); }
+  .edu-card .meta{ font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--text-soft); margin-top:6px; }
+  .lang-bar-row{ margin-bottom:16px; }
+  .lang-bar-row .lbl{ display:flex; justify-content:space-between; font-family:'IBM Plex Mono', monospace; font-size:0.8rem; color:var(--paper); margin-bottom:6px; }
+  .lang-bar{ height:6px; background:var(--line); border-radius:4px; overflow:hidden; }
+  .lang-bar > div{ height:100%; background:linear-gradient(90deg, var(--teal), var(--amber)); border-radius:4px; }
+  .interest-list{ list-style:none; margin:0; padding:0; }
+  .interest-list li{ padding:10px 0; border-bottom:1px solid var(--line); font-size:0.92rem; color:var(--text-soft); display:flex; gap:10px; }
+  .interest-list li b{ color:var(--amber); font-family:'IBM Plex Mono', monospace; font-size:0.75rem; min-width:26px; }
+
+  /* ---------- CONTACT ---------- */
+  .contact-card{
+    background:var(--paper); color:var(--text-paper); border-radius:20px; padding:56px 48px;
+    text-align:center; position:relative; overflow:hidden;
+  }
+  .contact-card h2{ font-size:clamp(1.8rem,4vw,2.6rem); color:var(--text-paper); }
+  .contact-card p{ color:#5a5236; max-width:480px; margin:14px auto 30px; line-height:1.6; }
+  .contact-btns{ display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+  .btn{
+    font-family:'IBM Plex Mono', monospace; font-size:0.85rem; text-decoration:none; padding:14px 26px;
+    border-radius:8px; display:inline-flex; align-items:center; gap:8px; transition:transform .2s;
+  }
+  .btn-primary{ background:var(--ink); color:var(--paper); }
+  .btn-outline{ border:1.5px solid var(--text-paper); color:var(--text-paper); }
+  .btn:hover, .btn:focus-visible{ transform:translateY(-2px); outline:none; }
+
+  footer{ padding:40px 0; text-align:center; font-family:'IBM Plex Mono', monospace; font-size:0.75rem; color:var(--text-soft); }
+
+  @media (max-width:760px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .stamp-wrap{ order:-1; margin-bottom:10px; }
+    .stamp, .stamp-core{ width:150px; height:150px; }
+    .stamp-inner{ width:112px; height:112px; }
+    .nav-links{ display:none; }
+    .skill-grid, .two-col{ grid-template-columns:1fr; }
+    .ticket{ grid-template-columns:70px 1fr; }
+    .stub .dates{ font-size:0.62rem; }
+    .contact-card{ padding:40px 24px; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{ animation:none !important; transition:none !important; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">HP<span>.</span>SINGH</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#credentials">Credentials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="bg-wrap">
+
+<header class="hero wrap" id="about">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Available for new roles</div>
+      <h1 class="name">Harender<br>Pal Singh</h1>
+      <p class="role-line">Training Manager · <strong>Quality Analyst</strong> · Content &amp; Event Producer</p>
+      <p class="hero-desc">Six-plus years auditing, coaching and training teams into shape — then spending the last two building an independent content and events brand from the ground up. I bring the same discipline I used auditing moderator queues to running a live show floor.</p>
+      <div class="chip-row">
+        <a class="chip" href="tel:9041116945">📞 90411 16945</a>
+        <a class="chip" href="mailto:harender6945@gmail.com">✉ harender6945@gmail.com</a>
+        <span class="chip">📍 India</span>
+      </div>
+    </div>
+    <div class="stamp-wrap">
+      <div class="stamp">
+        <div class="stamp-core">
+          <div class="stamp-inner">
+            <b>QC</b>
+            <small>APPROVED · EST. 2019</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-track">
+    <span><b>01</b> Training Delivery</span>
+    <span><b>02</b> Quality Audits</span>
+    <span><b>03</b> MIS &amp; Reporting</span>
+    <span><b>04</b> Team Leadership</span>
+    <span><b>05</b> Event Production</span>
+    <span><b>06</b> Content Creation</span>
+    <span><b>07</b> Process Improvement</span>
+    <span><b>01</b> Training Delivery</span>
+    <span><b>02</b> Quality Audits</span>
+    <span><b>03</b> MIS &amp; Reporting</span>
+    <span><b>04</b> Team Leadership</span>
+    <span><b>05</b> Event Production</span>
+    <span><b>06</b> Content Creation</span>
+    <span><b>07</b> Process Improvement</span>
+  </div>
+</div>
+
+<section id="experience" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">§ 01</span>
+    <h2 class="sec-title">Work Experience</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="ticket">
+    <div class="stub">
+      <span class="status now">Now</span>
+      <span class="dates">MAR 2024 — PRESENT</span>
+    </div>
+    <div class="ticket-body">
+      <h3>Video Director · Content Creator · Event Manager</h3>
+      <span class="org">Independent / Personal Brand — "Partylogist"</span>
+      <ul>
+        <li>Directed and edited multiple video projects, short films, and a music video</li>
+        <li>Created and managed content across Instagram and YouTube channels</li>
+        <li>Founded and operated Partylogist, delivering end-to-end event solutions</li>
+        <li>Hosted and managed events for the music industry and political parties</li>
+        <li>Handled casting, scripting, coordination, and execution of creative projects</li>
+        <li>Collaborated with artists, vendors, and clients to ensure quality delivery</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ticket">
+    <div class="stub">
+      <span class="status">Past</span>
+      <span class="dates">AUG 2023 — FEB 2024</span>
+    </div>
+    <div class="ticket-body">
+      <h3>Training Manager</h3>
+      <span class="org">Soft Age Information Technology Limited</span>
+      <ul>
+        <li>Trained Key Account Sales Managers and SMEs on sales process and client engagement</li>
+        <li>Delivered training on soft skills, communication, grooming, and productivity</li>
+        <li>Conducted onboarding and refresher training programs</li>
+        <li>Coached teams on customer interaction techniques to lift conversion rates</li>
+        <li>Bridged management and field teams to keep performance aligned</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ticket">
+    <div class="stub">
+      <span class="status">Past</span>
+      <span class="dates">2022 — 2023</span>
+    </div>
+    <div class="ticket-body">
+      <h3>Freelancer — Marketing &amp; Event Management</h3>
+      <span class="org">Independent</span>
+      <ul>
+        <li>Managed business deals, market analysis, and requirement gathering</li>
+        <li>Coordinated campaigns and events to promote products and services</li>
+        <li>Supervised teams, tracked targets, and ensured on-time delivery</li>
+        <li>Assisted businesses with growth strategy, outreach, and branding</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ticket">
+    <div class="stub">
+      <span class="status">Past</span>
+      <span class="dates">2022 — 2023</span>
+    </div>
+    <div class="ticket-body">
+      <h3>Quality Control Executive</h3>
+      <span class="org">La Panderia</span>
+      <ul>
+        <li>Ran end-to-end quality control across fermentation, baking, packing and dispatch</li>
+        <li>Monitored product quality, hygiene, and SOP compliance for food safety</li>
+        <li>Inspected in-process and finished goods, flagging deviations and corrective actions</li>
+        <li>Maintained quality checklists and coordinated with production to cut defects and waste</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ticket">
+    <div class="stub">
+      <span class="status">Past</span>
+      <span class="dates">JUN 2019 — JUL 2022</span>
+    </div>
+    <div class="ticket-body">
+      <h3>Senior QA · Quality Team Lead · Process Trainer</h3>
+      <span class="org">Adecco (Client: Bigo Live &amp; Likee)</span>
+      <ul>
+        <li>Led quality audits across content moderation and backend operations</li>
+        <li>Extracted, analyzed, and reported moderator performance data to management</li>
+        <li>Coached moderators with constructive feedback to lift accuracy and efficiency</li>
+        <li>Trained and onboarded new moderators, team leads, and full teams</li>
+        <li>Managed new process rollouts and smooth operational transitions</li>
+        <li>Drove process stabilization and quality improvement initiatives</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">§ 02</span>
+    <h2 class="sec-title">Skills &amp; Toolkit</h2>
+    <div class="sec-line"></div>
+  </div>
+  <div class="skill-grid">
+    <div class="panel">
+      <h3>Core Competencies</h3>
+      <ul class="check-list">
+        <li>Training &amp; Development</li>
+        <li>Quality Analysis &amp; Audits</li>
+        <li>Data Management &amp; Reporting (MIS)</li>
+        <li>Microsoft Excel &amp; 7 QC Tools</li>
+        <li>Process Improvement</li>
+        <li>Team Leadership &amp; Mentoring</li>
+        <li>Client &amp; Stakeholder Handling</li>
+        <li>Presentation &amp; Communication</li>
+        <li>Event &amp; Project Coordination</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Additional Skills &amp; Interests</h3>
+      <div class="tag-cloud">
+        <span class="tag">Content Writing &amp; Moderation</span>
+        <span class="tag">Video Editing &amp; Direction</span>
+        <span class="tag">Theater Artist &amp; Script Writing</span>
+        <span class="tag">Event Planning &amp; Execution</span>
+        <span class="tag">Compliance &amp; SOP Adherence</span>
+        <span class="tag">Operations &amp; Performance Mgmt</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">§ 03</span>
+    <h2 class="sec-title">Education &amp; Credentials</h2>
+    <div class="sec-line"></div>
+  </div>
+  <div class="two-col">
+    <div>
+      <div class="edu-card">
+        <div class="deg">M.Sc. Biotechnology</div>
+        <div class="meta">Chandigarh University, Gharuan · 2018 · CGPA 6.9</div>
+      </div>
+      <div class="edu-card">
+        <div class="deg">B.Sc. Biotechnology</div>
+        <div class="meta">MMU, Mullana, Ambala · 2016 · CGPA 7.9</div>
+      </div>
+      <div class="edu-card">
+        <div class="deg">Senior Secondary (XII), Science</div>
+        <div class="meta">Kendriya Vidyalaya No. 2, DMW Patiala (CBSE)</div>
+      </div>
+    </div>
+    <div>
+      <div class="panel" style="margin-bottom:18px;">
+        <h3>Languages</h3>
+        <div class="lang-bar-row">
+          <div class="lbl"><span>English</span><span>Professional</span></div>
+          <div class="lang-bar"><div style="width:80%"></div></div>
+        </div>
+        <div class="lang-bar-row">
+          <div class="lbl"><span>Hindi</span><span>Fluent</span></div>
+          <div class="lang-bar"><div style="width:100%"></div></div>
+        </div>
+        <div class="lang-bar-row">
+          <div class="lbl"><span>Punjabi</span><span>Fluent</span></div>
+          <div class="lang-bar"><div style="width:100%"></div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Field of Interest</h3>
+        <ul class="interest-list">
+          <li><b>01</b> Training &amp; Development</li>
+          <li><b>02</b> Quality Assurance &amp; Process Improvement</li>
+          <li><b>03</b> Operations &amp; Performance Management</li>
+          <li><b>04</b> Data Analysis &amp; MIS Reporting</li>
+          <li><b>05</b> Event &amp; Project Coordination</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <div class="contact-card">
+    <h2>Let's build something<br>worth auditing.</h2>
+    <p>Open to Training Manager, Quality Lead, and Operations roles — and always up for a well-run event.</p>
+    <div class="contact-btns">
+      <a class="btn btn-primary" href="mailto:harender6945@gmail.com">Email Me →</a>
+      <a class="btn btn-outline" href="tel:9041116945">Call 90411 16945</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="year"></span> Harender Pal Singh — Built with care, checked twice.</footer>
+
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const tickets = document.querySelectorAll('.ticket');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in-view'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.15 });
+  tickets.forEach(t=> io.observe(t));
+</script>
+
+</body>
+</html>
